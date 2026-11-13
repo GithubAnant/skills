@@ -18,6 +18,7 @@ A Claude Code plugin for design workflows, repo automation, and reusable agent p
 | [Comfy Wave Loader](#comfy-wave-loader) | Build masked-SVG wordmark loaders with a rising liquid wave |
 | [Tauri macOS Window Drag](#tauri-macos-window-drag) | Diagnose and fix Tauri v2 macOS titlebar and window dragging |
 | [Filled UI Icons](#filled-ui-icons) | Create crisp custom filled SVG families with consistent weight and clean negative-space cutouts |
+| [Screenshot Audit Artifact](#screenshot-audit-artifact) | Audit an app's UI from 2× screenshots and publish a filterable evidence page with red-boxed crops that doubles as a fix tracker |
 
 ---
 
@@ -155,3 +156,12 @@ claude --plugin-dir /path/to/this/repo
 ## License
 
 MIT
+
+---
+
+### Screenshot Audit Artifact
+
+> Capture every screen at 2× with mock data, fan out auditor agents that return findings with percent boxes, crop each finding with a red box, and publish one page: worst-first cards, severity / kind / surface / status filters, numbered whole screens and a zoom viewer. Republish to the same URL as fixes land.
+
+**Example triggers:**
+`"audit the whole UI with screenshots"` · `"make an audit artifact with images"` · `"find every spacing and copy problem"` · `"mark these findings fixed on the audit page"`
