@@ -19,6 +19,7 @@ A Claude Code plugin for design workflows, repo automation, and reusable agent p
 | [Tauri macOS Window Drag](#tauri-macos-window-drag) | Diagnose and fix Tauri v2 macOS titlebar and window dragging |
 | [Filled UI Icons](#filled-ui-icons) | Create crisp custom filled SVG families with consistent weight and clean negative-space cutouts |
 | [Screenshot Audit Artifact](#screenshot-audit-artifact) | Audit an app's UI from 2× screenshots and publish a filterable evidence page with red-boxed crops that doubles as a fix tracker |
+| [Write Simply](#write-simply) | Write and edit prose in plain words and short sentences, based on Paul Graham's "Write Simply" |
 
 ---
 
@@ -165,3 +166,12 @@ MIT
 
 **Example triggers:**
 `"audit the whole UI with screenshots"` · `"make an audit artifact with images"` · `"find every spacing and copy problem"` · `"mark these findings fixed on the audit page"`
+
+---
+
+### Write Simply
+
+> Applies Paul Graham's [Write Simply](https://paulgraham.com/simply.html) to docs, emails, PR descriptions, UI copy and reports: ordinary words, one idea per sentence, a fast first draft, then edit mostly by cutting. Ends with a short check before sending.
+
+**Example triggers:**
+`"write simply"` · `"make this simpler"` · `"cut the jargon"` · `"this reads clunky, tighten it"` · `"edit my draft"`
