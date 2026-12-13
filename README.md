@@ -20,6 +20,7 @@ A Claude Code plugin for design workflows, repo automation, and reusable agent p
 | [Filled UI Icons](#filled-ui-icons) | Create crisp custom filled SVG families with consistent weight and clean negative-space cutouts |
 | [Screenshot Audit Artifact](#screenshot-audit-artifact) | Audit an app's UI from 2× screenshots and publish a filterable evidence page with red-boxed crops that doubles as a fix tracker |
 | [Write Simply](#write-simply) | Write and edit prose in plain words and short sentences, based on Paul Graham's "Write Simply" |
+| [Red Team](#red-team) | Authorised attack pass on your own codebase: one attacker agent per surface, every finding proved by a failing test before and after the fix |
 
 ---
 
@@ -175,3 +176,12 @@ MIT
 
 **Example triggers:**
 `"write simply"` · `"make this simpler"` · `"cut the jargon"` · `"this reads clunky, tighten it"` · `"edit my draft"`
+
+---
+
+### Red Team
+
+> Runs an authorised red-team pass on your own code: parallel attacker agents per trust boundary (API authz, hidden instructions, local files, privacy, OS builds, mic/camera, updates). Each finding needs a failing `attack_*` test (BEFORE) and the same test passing after the fix (AFTER), then a plain-English walkthrough, owner decisions, a fresh-eyes review that hunts over-blocking, and merge.
+
+**Example triggers:**
+`"red team this repo"` · `"attack it and fix what you find"` · `"find security bugs with evidence"` · `"before/after proof for every fix"`
