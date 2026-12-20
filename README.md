@@ -14,6 +14,7 @@ A Claude Code plugin for design workflows, repo automation, and reusable agent p
 | [Shine Sweep Button](#shine-sweep-button) | A glistening diagonal light streak that glides across a button on hover — and glides back out at matching speed |
 | [Infinite Pan Grid](#infinite-pan-grid) | Smooth bidirectional infinite 2D pan grids in React/Next.js — GPU transform, no scrollbars, no lag |
 | [Responsive 3D Hero](#responsive-3d-hero) | basement.studio-style wireframe R3F heroes in Next.js — per-route cameras, postFX, asset manifests, no Sanity |
+| [Mac Desktop Preview](skills/mac-desktop-preview/SKILL.md) | Showcase a Mac app in a Tide-style interactive desktop with a native panel and a replaceable wallpaper |
 | [Create Donut Chart](#create-donut-chart) | Build lightweight, interactive, dependency-free custom SVG donut charts in React |
 | [Comfy Wave Loader](#comfy-wave-loader) | Build masked-SVG wordmark loaders with a rising liquid wave |
 | [Tauri macOS Window Drag](#tauri-macos-window-drag) | Diagnose and fix Tauri v2 macOS titlebar and window dragging |
