@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Prompt"
+  short_description: "Turn a rough problem into a ready-to-send agent prompt"
+  default_prompt: "Use $agent-prompt to turn my rough idea into one paste-ready assignment."

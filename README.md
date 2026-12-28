@@ -6,6 +6,7 @@ A Claude Code plugin for design workflows, repo automation, and reusable agent p
 
 | Skill | What it does |
 |-------|-------------|
+| [Agent Prompt](#agent-prompt) | Turn a rough idea into a ready-to-send prompt for another agent |
 | [60-30-10 Color Rule](#-60-30-10-color-rule) | Color palette framework adapted from cinematic color theory |
 | [Capy](#-capy--design-system-inspector--preview-builder) | Scans your codebase to extract tokens, discover components, and build a `/preview` route |
 | [Owner Deploy Trigger](#owner-deploy-trigger) | Sets up owner empty-commit GitHub Actions deploy triggers |
@@ -22,6 +23,14 @@ A Claude Code plugin for design workflows, repo automation, and reusable agent p
 | [Screenshot Audit Artifact](#screenshot-audit-artifact) | Audit an app's UI from 2× screenshots and publish a filterable evidence page with red-boxed crops that doubles as a fix tracker |
 | [Write Simply](#write-simply) | Write and edit prose in plain words and short sentences, based on Paul Graham's "Write Simply" |
 | [Red Team](#red-team) | Authorised attack pass on your own codebase: one attacker agent per surface, every finding proved by a failing test before and after the fix |
+
+---
+
+### Agent Prompt
+
+Describe a problem and get one prompt you can paste into another agent. The skill keeps your scope and approval requirements intact and leaves execution to the receiving agent.
+
+Try `/design-skills:agent-prompt Search feels slow. Find out where the time goes.`
 
 ---
 
