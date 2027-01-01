@@ -1,0 +1,4 @@
+interface:
+  display_name: "Framer Extract"
+  short_description: "Capture and verify a local Framer runtime mirror"
+  default_prompt: "Use $framer-extract to make a private, offline-tested local copy of this authorized Framer site."

@@ -6,6 +6,7 @@ A Claude Code plugin for design workflows, repo automation, and reusable agent p
 
 | Skill | What it does |
 |-------|-------------|
+| [Framer Extract](#framer-extract) | Save an authorized Framer site locally and compare its layout, motion, and interactions offline |
 | [Agent Prompt](#agent-prompt) | Turn a rough idea into a ready-to-send prompt for another agent |
 | [60-30-10 Color Rule](#-60-30-10-color-rule) | Color palette framework adapted from cinematic color theory |
 | [Capy](#-capy--design-system-inspector--preview-builder) | Scans your codebase to extract tokens, discover components, and build a `/preview` route |
@@ -23,6 +24,14 @@ A Claude Code plugin for design workflows, repo automation, and reusable agent p
 | [Screenshot Audit Artifact](#screenshot-audit-artifact) | Audit an app's UI from 2× screenshots and publish a filterable evidence page with red-boxed crops that doubles as a fix tracker |
 | [Write Simply](#write-simply) | Write and edit prose in plain words and short sentences, based on Paul Graham's "Write Simply" |
 | [Red Team](#red-team) | Authorised attack pass on your own codebase: one attacker agent per surface, every finding proved by a failing test before and after the fix |
+
+---
+
+### Framer Extract
+
+[Framer Extract](skills/framer-extract/SKILL.md) saves the published site’s code and assets for private offline replay. It checks responsive layouts, animations, video playback, and navigation. It cannot recover the editable Framer project.
+
+Try `/design-skills:framer-extract Capture my Framer site at <URL> and verify it offline.`
 
 ---
 
